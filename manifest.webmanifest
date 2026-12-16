@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "रामगाथा 3D",
+  "short_name": "रामगाथा 3D",
+  "description": "An interactive 3D adventure inspired by Shri Ramcharitmanas, Bal Kand.",
+  "lang": "hi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1522",
+  "theme_color": "#0a1522",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
